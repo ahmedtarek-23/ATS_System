@@ -1,0 +1,95 @@
+[
+  {
+    "application_id": 1,
+    "name": "Ideal Match",
+    "work_authorization": "Authorized",
+    "education_tier": 2,
+    "skills": ["Python", "PostgreSQL", "Docker"],
+    "projects": [
+      {"name": "Orders API", "skills_used": ["Python", "PostgreSQL", "Docker"]},
+      {"name": "Billing service", "skills_used": ["Python", "Docker"]}
+    ],
+    "employments": [
+      {"company": "Alpha Labs", "title": "Backend Engineer", "duration_years": 4.0, "fte": 1.0, "type": "FULL_TIME", "skills_used": ["Python", "PostgreSQL", "Docker"], "responsibilities": "Owned APIs and designed service boundaries."}
+    ],
+    "resume_text": "Backend developer with four years of Python, PostgreSQL, and Docker experience.",
+    "language_level": "C1", "parse_status": "clean"
+  },
+  {
+    "application_id": 2,
+    "name": "Alias Case",
+    "work_authorization": "Authorized",
+    "education_tier": 2,
+    "skills": ["Py", "Postgres", "Docker"],
+    "projects": [
+      {"name": "Orders API", "skills_used": ["Py", "Postgres", "Docker"]},
+      {"name": "Deployments", "skills_used": ["Docker"]}
+    ],
+    "employments": [
+      {"company": "Beta Systems", "title": "Backend Engineer", "duration_years": 4.0, "fte": 1.0, "type": "FULL_TIME", "skills_used": ["Py", "Postgres"], "responsibilities": "Built and maintained backend services."}
+    ],
+    "resume_text": "Backend developer using Py, Postgres, and Docker.",
+    "language_level": "B2", "parse_status": "clean"
+  },
+  {
+    "application_id": 3,
+    "name": "Unauthorized Strong Candidate",
+    "work_authorization": "Unauthorized",
+    "education_tier": 3,
+    "skills": ["Python", "PostgreSQL", "Docker"],
+    "projects": [
+      {"name": "Platform", "skills_used": ["Python", "PostgreSQL", "Docker"]},
+      {"name": "Automation", "skills_used": ["Python", "Docker"]}
+    ],
+    "employments": [
+      {"company": "Gamma Corp", "title": "Staff Backend Engineer", "duration_years": 10.0, "fte": 1.0, "type": "FULL_TIME", "skills_used": ["Python", "PostgreSQL", "Docker"], "responsibilities": "Led architecture and mentored engineers."}
+    ],
+    "resume_text": "Experienced backend engineer.",
+    "language_level": "C2", "parse_status": "clean"
+  },
+  {
+    "application_id": 4,
+    "name": "Keyword Stuffer",
+    "work_authorization": "Authorized",
+    "education_tier": 1,
+    "skills": ["Python", "Git", "JavaScript"],
+    "projects": [{"name": "Web page", "skills_used": ["Python"]}],
+    "employments": [
+      {"company": "Delta Studio", "title": "Senior Backend Developer", "duration_years": 4.0, "fte": 1.0, "type": "FULL_TIME", "skills_used": ["Python"], "responsibilities": "Maintained scripts and reports."}
+    ],
+    "resume_text": "Senior developer. PostgreSQL Docker Kubernetes AWS MongoDB Kafka Redis.",
+    "language_level": "B1", "parse_status": "clean"
+  },
+  {
+    "application_id": 5,
+    "name": "Part-Time Projects",
+    "work_authorization": "Authorized",
+    "education_tier": 2,
+    "skills": ["Python", "PostgreSQL"],
+    "projects": [
+      {"name": "Home lab API", "skills_used": ["Docker"]},
+      {"name": "Volunteer deployment", "skills_used": ["Docker"]}
+    ],
+    "employments": [
+      {"company": "Epsilon Works", "title": "Backend Engineer", "duration_years": 2.0, "fte": 0.5, "type": "FULL_TIME", "skills_used": ["Python", "PostgreSQL"], "responsibilities": "Implemented database-backed services."}
+    ],
+    "resume_text": "Part-time backend engineer with verified Docker side projects.",
+    "language_level": "C1", "parse_status": "clean"
+  },
+  {
+    "application_id": 6,
+    "name": "Degree Floor Failure",
+    "work_authorization": "Authorized",
+    "education_tier": 0,
+    "skills": ["Python", "PostgreSQL", "Docker"],
+    "projects": [
+      {"name": "Orders API", "skills_used": ["Python", "PostgreSQL", "Docker"]},
+      {"name": "Billing service", "skills_used": ["Python", "Docker"]}
+    ],
+    "employments": [
+      {"company": "Zeta Labs", "title": "Backend Engineer", "duration_years": 4.0, "fte": 1.0, "type": "FULL_TIME", "skills_used": ["Python", "PostgreSQL", "Docker"], "responsibilities": "Owned backend services."}
+    ],
+    "resume_text": "Backend developer with four years of experience.",
+    "language_level": "C1", "parse_status": "clean"
+  }
+]

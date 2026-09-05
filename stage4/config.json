@@ -1,0 +1,53 @@
+{
+  "vacancy_id": "BE-2026-001",
+  "title": "Backend Python Engineer",
+  "knockout_gates": {
+    "requires_work_auth": true,
+    "min_education_tier": 1
+  },
+  "criteria": {
+    "technical_skills": {
+      "weight": 0.40,
+      "minimum_score": 60,
+      "essential_skills": {
+        "Python": {
+          "minimum_credit": 1.0
+        }
+      },
+      "subcriteria": {
+        "Python": 0.40,
+        "PostgreSQL": 0.35,
+        "Docker": 0.25
+      }
+    },
+    "experience": {
+      "weight": 0.30,
+      "minimum_years": 3.0,
+      "mandatory": true
+    },
+    "education": {
+      "weight": 0.15,
+      "tier_scores": {
+        "0": 0,
+        "1": 70,
+        "2": 85,
+        "3": 100
+      }
+    },
+    "projects": {
+      "weight": 0.10,
+      "minimum_projects": 2
+    },
+    "language": {
+      "weight": 0.05,
+      "level_scores": {
+        "A1": 10,
+        "A2": 30,
+        "B1": 50,
+        "B2": 65,
+        "C1": 85,
+        "C2": 100
+      }
+    }
+  }
+}

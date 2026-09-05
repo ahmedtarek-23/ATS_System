@@ -1,0 +1,44 @@
+[
+  {
+    "application_id": 9003,
+    "name": "Casey Moore",
+    "work_authorization": "Requires Sponsorship",
+    "education_tier": 1,
+    "skills": ["Python", "Postgres", "JavaScript", "Git"],
+    "projects": [
+      {
+        "name": "Orders API",
+        "skills_used": ["Postgres", "Docker", "FastAPI"]
+      },
+      {
+        "name": "Usage dashboard",
+        "skills_used": ["JavaScript", "Docker"]
+      }
+    ],
+    "employments": [
+      {
+        "company": "Alpha Labs",
+        "title": "Software Engineering Intern",
+        "duration_years": 1.0,
+        "fte": 0.5,
+        "type": "INTERNSHIP",
+        "skills_used": ["Python"],
+        "responsibilities": "Built internal Python backend features and supported deployments."
+      },
+      {
+        "company": "Alpha Labs",
+        "title": "Backend Engineer",
+        "duration_years": 2.0,
+        "fte": 0.8,
+        "type": "FULL_TIME",
+        "skills_used": ["Python", "Postgres"],
+        "responsibilities": "Owned APIs, mentored interns, designed service boundaries, and improved reliability."
+      }
+    ],
+    "resume_text": "Backend engineer with Python API ownership, PostgreSQL projects, and deployment experience.",
+    "has_certifications": false,
+    "language_level": "B2",
+    "parse_status": "clean",
+    "relocation": "Unknown"
+  }
+]
